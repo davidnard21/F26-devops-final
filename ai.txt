@@ -1,0 +1,11 @@
+I used OpenAI gpt-6.1-terra to help assist on recommending and writing the Dockerfile. 
+
+It was also used to lay the foundation of deploy.yml, but not all of it.
+The build and run commands were written out by hand.
+
+The inventory.ini file was explained to me by AI. 
+
+The README.md had one section, 'ansible deployment', that was written by AI, but reviewed by myself.
+
+All files that were generated or assisted by AI were run multiple times and reviewed line by line to ensure they work.
+I made sure to understand what each line of each file was doing and why. I attempted to keep AI usage to a minimum. 
